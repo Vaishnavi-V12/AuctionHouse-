@@ -113,7 +113,7 @@ The application provides a centralized platform for buyers and sellers through a
 
 **Youtube link:**
 
-**Task submission link:**
+**Task submission link:** https://www.freeinternships.in/blog/
 
 ## 9. Project Information
 
